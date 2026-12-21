@@ -1,3 +1,5 @@
+![banner](banner.png)
+
 # 🍎 Moderamaça
 
 **Um bot de moderação para Discord!**
